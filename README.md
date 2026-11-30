@@ -39,13 +39,13 @@ Runtime and tooling:
 
 <!-- upstream:start -->
 
-76 merged pull requests in projects I don't own. The latest:
+84 merged pull requests in projects I don't own. The latest:
 
-- [termux/termux-packages#33274](https://github.com/termux/termux-packages/pull/33274): enhance(main/dotnet10.0): build with CoreCLR instead of Mono
-- [dotnet/runtime#137198](https://github.com/dotnet/runtime/pull/137198): Fix the ioctl configure check on bionic
-- [dotnet/runtime#137158](https://github.com/dotnet/runtime/pull/137158): Don't enable FeatureXplatEventSource for linux-bionic
-- [dotnet/runtime#137159](https://github.com/dotnet/runtime/pull/137159): Bundle the CoreCLR runtime pack for linux-bionic
-- [podman-container-tools/podman#30109](https://github.com/podman-container-tools/podman/pull/30109): Revert rejected container updates and skip no-op pids updates
+- [esp-rs/esp-hal#6974](https://github.com/esp-rs/esp-hal/pull/6974): esp-radio: optional BR/EDR (dual mode) for the ESP32 controller
+- [embassy-rs/xarxa#53](https://github.com/embassy-rs/xarxa/pull/53): dhcpv4_server: answer INIT-REBOOT clients it has no record of
+- [embassy-rs/embassy#7682](https://github.com/embassy-rs/embassy/pull/7682): cyw43: leave room for a BDC data offset of up to 8 words
+- [embassy-rs/embassy#7681](https://github.com/embassy-rs/embassy/pull/7681): cyw43: clear SDIO interrupts before reading the frames
+- [embassy-rs/embassy#7679](https://github.com/embassy-rs/embassy/pull/7679): cyw43: host-side WPA2-PSK authenticator for access points
 
 <!-- upstream:end -->
 
