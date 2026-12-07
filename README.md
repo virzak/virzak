@@ -39,13 +39,13 @@ Runtime and tooling:
 
 <!-- upstream:start -->
 
-84 merged pull requests in projects I don't own. The latest:
+86 merged pull requests in projects I don't own. The latest:
 
+- [termux/termux-packages#33479](https://github.com/termux/termux-packages/pull/33479): addpkg(main/dotnet11.0): 11.0.0
+- [esp-rs/espflash#1150](https://github.com/esp-rs/espflash/pull/1150): fix: clear the force download boot flag before a hard or watchdog reset
 - [esp-rs/esp-hal#6974](https://github.com/esp-rs/esp-hal/pull/6974): esp-radio: optional BR/EDR (dual mode) for the ESP32 controller
 - [embassy-rs/xarxa#53](https://github.com/embassy-rs/xarxa/pull/53): dhcpv4_server: answer INIT-REBOOT clients it has no record of
 - [embassy-rs/embassy#7682](https://github.com/embassy-rs/embassy/pull/7682): cyw43: leave room for a BDC data offset of up to 8 words
-- [embassy-rs/embassy#7681](https://github.com/embassy-rs/embassy/pull/7681): cyw43: clear SDIO interrupts before reading the frames
-- [embassy-rs/embassy#7679](https://github.com/embassy-rs/embassy/pull/7679): cyw43: host-side WPA2-PSK authenticator for access points
 
 <!-- upstream:end -->
 
